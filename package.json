@@ -1,0 +1,13 @@
+{
+  "name": "marketrise-solutions-vercel",
+  "version": "13.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "leads": "node --env-file-if-exists=.env scripts/leads.mjs",
+    "dev": "vercel dev"
+  }
+}
